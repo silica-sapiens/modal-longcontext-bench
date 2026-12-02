@@ -48,9 +48,6 @@ dataset_info:
     dtype: string
   - name: explanation
     dtype: string
-  splits:
-  - name: test
-    num_examples: 48
 ---
 
 # Bilingual Long-Form Narrative Continuity Benchmark (`longform-continuity-bench-v0`)
